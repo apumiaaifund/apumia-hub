@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-hub)](https://m8ven.ai/mcp/apumiaaifund/apumia-hub?s=readme)
+
 # apumia-hub-demo
 
 Public demo: APUMIA Hub — prove, dashboard, guard.
